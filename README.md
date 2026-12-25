@@ -130,7 +130,7 @@ A curated list of awesome pipe libraries and programming languages.
 
 ## LiveScript
 
-- [Piping](https://livescript.net/#piping) - A language which compiles to JavaScript (`|>` and `<|`)
+- [Piping](https://livescript.net/#piping) - A language which compiles to JavaScript (`|>` and `<|`) *(unmaintained)*
 
 ## MoonBit
 
@@ -173,8 +173,8 @@ A curated list of awesome pipe libraries and programming languages.
 ## Python
 
 - [Coconut](https://coconut-lang.org/) - Simple, elegant, Pythonic functional programming (`|>`, `<|`, `|*>`, `|?>`)
-- [dg(dogelang)](https://pyos.github.io/dg/) - A programming language for the CPython VM
-- [Mochi](https://github.com/i2y/mochi) - Dynamically typed functional programming language
+- [dg(dogelang)](https://pyos.github.io/dg/) - A programming language for the CPython VM *(unmaintained)*
+- [Mochi](https://github.com/i2y/mochi) - Dynamically typed functional programming language *(unmaintained)*
 - [pipe](https://pypi.org/project/pipe/) - Module enabling a sh-like infix syntax (using pipes)
 
 ## R
@@ -201,9 +201,9 @@ A curated list of awesome pipe libraries and programming languages.
 
 ## Ruby
 
-- [pipe_envy](https://github.com/hopsoft/pipe_envy) - Elixir style pipe operator for Ruby
-- [piped_ruby](https://github.com/tiagopog/piped_ruby) - Pipe things in Ruby
-- [chainable_methods](https://github.com/akitaonrails/chainable_methods) - The most complete implementation of an Elixir/F#-like "Pipe" for Ruby in the form of "chainable methods"
+- [pipe_envy](https://github.com/hopsoft/pipe_envy) - Elixir style pipe operator for Ruby *(unmaintained)*
+- [piped_ruby](https://github.com/tiagopog/piped_ruby) - Pipe things in Ruby *(unmaintained)*
+- [chainable_methods](https://github.com/akitaonrails/chainable_methods) - The most complete implementation of an Elixir/F#-like "Pipe" for Ruby in the form of "chainable methods" *(unmaintained)*
 
 ## Rust
 
